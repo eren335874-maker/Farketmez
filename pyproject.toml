@@ -1,0 +1,20 @@
+﻿[project]
+name = "drej-panel"
+version = "1.0.0"
+description = "Drej Panel Android Uygulamasi"
+requires-python = ">=3.10"
+dependencies = [
+  "flet>=0.24.0",
+  "pillow>=10.0.0",
+]
+
+[tool.flet]
+org = "com.drejpanel"
+product = "Drej Panel"
+company = "Drej Panel"
+copyright = "Copyright (C) 2026 Drej Panel"
+
+[tool.flet.android.permission]
+"android.permission.READ_MEDIA_IMAGES" = true
+"android.permission.READ_EXTERNAL_STORAGE" = true
+"android.permission.WRITE_EXTERNAL_STORAGE" = true
